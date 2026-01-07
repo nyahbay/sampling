@@ -40,30 +40,37 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `3`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+This survey examines how age relates to music taste, focusing on perceptions of popular music. It also collects retrospective information about how individuals’ tastes have changed over their lifetime to compare differences between age groups and within the same person over time.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: People aged 13 and older living in Canada, including a wide range of ages to support comparisons across age groups.
+
+Sampling frame: A recruited participant pool (e.g. an online panel with screening to ensure age quotas are met).
+
+Sampling units: Individual people eligible by age and residence criteria.
+
+Observational units: Individual respondents (each person contributes one completed survey).
+
+Overall sampling strategy: Stratified quota sampling by age group (e.g., 13–17, 18–24, 25–34, 35–44, 45–54, 55–64, 65+) to ensure completeness across ages. Within each group, monitor response rates and recruit additional participants in groups with low responses. 
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. What is your age?
+2. In a typical week, how many hours do you spend actively listening to music (not just in the background)?
+3. How would you rate your overall enjoyment of today’s popular music?
+4. How often do you listen to music that is currently popular?
+5. Which genres do you listen to at least monthly?
+6. Compared to when you were about 16 years old, how has your music taste changed overall?
+7. When did you most recently discover a new artist you liked?
+8. What are the top 1–3 factors that most influence what you listen to today?
+9. In 2–4 sentences, describe why you do or do not enjoy today’s popular music.
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +78,20 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: two-stage sampling design. The sampling units are the groups of telephone numbers. The final stage units are individuals within the identified households.
+2. Sample size: approximately 50,000 units. 40,000 invitation letters to the electronic questionnaire were sent to selected households. 24,000 compelted questionnaires were expected.
+3. Target population: everyone aged 15+ living in the 10 Canadian provinces, excluding full-time residents of institutions.  
+4. Sampling frame: frame combines landline and cellular telephone numbers with Statistics Canada’s dwelling frame. Frame records are groups of phone numbers linked to an address (or a single number when linkage to address isn’t possible).
+5. Survey mode(s): electronic questionnaire or through CATI (computer assisted telephone interviewing)
+6. Timeline: colection dates were 2018-09-04 to 2018-12-28
+7. Response rate: 41.9%
+8. Weights: Person-level weight: WGHT_PER (main analysis weight). Bootstrap weights created for design-based variance estimation. Weight adjustments included adjustment for the rejective sampling of non-volunteers, adjustment so weighted income distribution matches 2017 CIS by province, adjustment to population totals. 
+9. Data processing: Processing used SSPE (a set of generalized processing steps). Edits were performed at macro/micro levels: family, consistency, and flow edits, plus checks like age vs birth date. CATI system enforced range checks and built-in edits during the interview.
+10. Cleaning, imputation, etc: Imputation primarily via donor imputation, with mean imputation used when donor imputation couldn’t be used. Imputation was done in nine steps (income; formal volunteering; informal volunteering; donation and solicitation variables). Personal income questions were not asked but obtained via linkage to tax data (2017 T1FF) for 81.9% of respondents. Family income was obtained for 81.7% of households. Remaining values imputed.
+11. Sources of error: Sampling error (variance estimation supported via bootstrap weights), coverage error (households without telephones), Nonresponse at household and individual stages (weights adjusted for nonresponse), response and processing errors. 
+12. Limitations, known biases, etc: Not appropriate to compare 2018 results with previous GSS GVP iterations, due to introduction of internet mode and other changes. Electronic questionnaire likely impacted estimates. Undercoverage risk from excluding households without telephones. Target population excludes institutional residents and territory residents. Response rate (41.9%) implies meaningful potential for nonresponse bias despite weight adjustments.
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234, https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getMainChange&Id=143876, https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+
 ```
 
 ## Rubric
